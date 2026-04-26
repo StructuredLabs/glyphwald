@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/StructuredLabs/.github/main/GlyphwaldBanner.png" alt="Logo">
+  <img src="https://github.com/user-attachments/assets/0be73e39-6e74-46f7-b3e0-1873cc4f8017" 
+       alt="Project Logo" 
+       width="48" />
 </p>
 
 <br>
